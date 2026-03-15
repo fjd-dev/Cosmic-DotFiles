@@ -1,0 +1,55 @@
+{
+  // WORKBENCH
+  "workbench.startupEditor": "none",
+  "workbench.sideBar.location": "right",
+  "workbench.colorTheme": "GitHub Dark Default",
+  "workbench.iconTheme": "bearded-icons",
+  "workbench.productIconTheme": "fluent-icons",
+  "workbench.editor.showTabs": "single",
+  "workbench.tree.indent": 20,
+  // EDITOR
+  "editor.fontFamily": "Monaspace Neon NF",
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.6,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.scrollbar.vertical": "hidden",
+  "editor.formatOnSave": true,
+  "editor.minimap.enabled": false,
+  "editor.selectionHighlight": false,
+  "editor.occurrencesHighlight": "off",
+  "editor.renderLineHighlight": "gutter",
+  "editor.cursorStyle": "underline",
+  "editor.cursorSmoothCaretAnimation": "on",
+  // ZEN
+  "zenMode.centerLayout": true,
+  "zenMode.fullScreen": true,
+  "zenMode.hideActivityBar": false,
+  "zenMode.hideLineNumbers": false,
+  "zenMode.restore": true,
+  "zenMode.hideStatusBar": false,
+  "zenMode.showTabs": "single",
+  "zenMode.silentNotifications": true,
+  // TERMINAL
+  "terminal.integrated.fontFamily": "Monaspace Krypton NF",
+  "terminal.integrated.fontSize": 13,
+  "terminal.integrated.cursorStyle": "underline",
+  "terminal.integrated.cursorStyleInactive": "underline",
+  "terminal.integrated.fontWeight": 300,
+  // FILES
+  "files.autoSave": "onFocusChange",
+  // PYTHON
+  "python.analysis.typeCheckingMode": "basic",
+  // COPILOT
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "jsonc": false
+  },
+  // TELEMETRY
+  "telemetry.feedback.enabled": false,
+  "telemetry.telemetryLevel": "off"
+}
