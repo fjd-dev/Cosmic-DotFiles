@@ -1,0 +1,46 @@
+// Zed settings
+{
+  "icon_theme": "Bearded Icon Theme",
+  "ui_font_size": 15,
+  "ui_font_family": "Monaspace Krypton NF",
+  "buffer_font_size": 14,
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "show_edit_predictions": false,
+  "current_line_highlight": "gutter",
+  "cursor_shape": "underline",
+  "selection_highlight": false,
+  "autosave": "on_focus_change",
+  "format_on_save": "on",
+  "theme": {
+    "mode": "system",
+    "light": "GitHub Dark Default",
+    "dark": "GitHub Dark Default",
+  },
+  "tab_bar": {
+    "show": false,
+  },
+  "edit_predictions": {
+    "provider": "zed",
+    "mode": "subtle",
+  },
+  "terminal": {
+    "dock": "left",
+    "font_family": "Monaspace Krypton NF",
+    "font_size": 13,
+    "cursor_shape": "underline",
+  },
+  "notification_panel": {
+    "dock": "left",
+  },
+  "agent": {
+    "dock": "left",
+    "model_parameters": [],
+  },
+  "project_panel": {
+    "dock": "right",
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+}
